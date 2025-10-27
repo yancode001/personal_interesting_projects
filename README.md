@@ -27,4 +27,5 @@ https://medium.com/@yan.deng1102/voice-enabled-chatbot-on-raspberry-pi-a-hands-f
 6. Wandering Through the Fabric of Spacetime: The Whisper of Metrics
 https://medium.com/@yan.deng1102/wandering-through-the-fabric-of-spacetime-the-whisper-of-metrics-c18a10494bef
 
-
+7. Agentic AI System: From Query to Retrieval, Reranking, and Summarization through Multi-Agent Orchestration
+https://medium.com/@yan.deng1102/agentic-ai-system-from-query-to-retrieval-reranking-and-summarization-through-multi-agent-47eba2ef7af8
