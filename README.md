@@ -29,3 +29,9 @@ https://medium.com/@yan.deng1102/wandering-through-the-fabric-of-spacetime-the-w
 
 7. Agentic AI System: From Query to Retrieval, Reranking, and Summarization through Multi-Agent Orchestration
 https://medium.com/@yan.deng1102/agentic-ai-system-from-query-to-retrieval-reranking-and-summarization-through-multi-agent-47eba2ef7af8
+
+8. How to Use Lean 4 to Prove and Verify a Mathematical Solution
+https://medium.com/@yan.deng1102/how-to-use-lean-language-to-prove-verify-a-math-problems-solution-4c87bd10aec1
+
+
+8 
